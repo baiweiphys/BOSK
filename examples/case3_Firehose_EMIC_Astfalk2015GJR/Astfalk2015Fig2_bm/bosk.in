@@ -1,0 +1,4 @@
+qs(e)  ms(me)  ns(m^-3)  Tsz(eV)  Tsx(eV)  us0/c  kappas  kappasz_threshold  betas  deltas  Ns
+-1.0   1.0     1.0e14    7.0e1    7.0e1    0      301     300                100    1       2
+ 1.0   1836.0  1.0e14    0.5e3    2.0e3    0      301     300                100    1       2
+
