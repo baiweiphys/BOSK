@@ -1,6 +1,7 @@
 # BO-SK: A Matrix Eigenvalue Solver for Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions (MATLAB Version)
 
 **Version 1.0** | [GitHub Repository](https://github.com/baiweiphys/BOSK/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660667.svg)](https://doi.org/10.5281/zenodo.25660667)
 
 ## Overview
 
