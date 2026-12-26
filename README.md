@@ -32,7 +32,10 @@ A Julia implementation of BO-SK is also available in the [BOSK.jl repository](ht
 
 The calculated results are saved in the `output/` directory of each benchmark case.
 
-\<!-- ## Reference  [Full paper citation and DOI to be added.] -->
+## Reference  
+<!--
+[Full paper citation and DOI to be added.] 
+-->
 
 ## Authors
 
