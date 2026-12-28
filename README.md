@@ -41,11 +41,11 @@ The calculated results are saved in the `output/` directory of each benchmark ca
 
 ## Authors
 
-**Wei Bai** — Software development.
+**Wei Bai** — Software development and mathematical formulation.
 
 Email: [baiwei12@mail.ustc.edu.cn](mailto\:baiwei12@mail.ustc.edu.cn); [baiweiphys@gmail.com](mailto\:baiweiphys@gmail.com)
 
-**Huasheng Xie** — Guidance on the BO framework.
+**Huasheng Xie** — Research guidance on the development of the BO framework.
 
 Email: [huashengxie@gmail.com](mailto\:huashengxie@gmail.com)
 
