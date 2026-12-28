@@ -30,7 +30,7 @@ A Julia implementation of BO-SK is also available in the [BOSK.jl repository](ht
 
 1. Navigate to a benchmark directory under `examples/`.
 2. Edit `bosk.in` to set the input parameters.
-3. Run `main_bopbk.m` in MATLAB.
+3. Run `main_bosk.m` in MATLAB.
 
 The calculated results are saved in the `output/` directory of each benchmark case.
 
