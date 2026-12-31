@@ -35,9 +35,18 @@ A Julia implementation of BO-SK is also available in the [BOSK.jl repository](ht
 The calculated results are saved in the `output/` directory of each benchmark case.
 
 ## Reference  
-<!--
-[Full paper citation and DOI to be added.] 
--->
+```bibtex
+@misc{bai2026lineareigenmodeframeworkparallel,
+      title={A Linear Eigenmode Framework for Parallel and Perpendicular Wave Dispersion in Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions}, 
+      author={Wei Bai and Huasheng Xie},
+      year={2026},
+      eprint={2612.47958},
+      archivePrefix={arXiv},
+      primaryClass={physics.plasm-ph},
+      url={https://arxiv.org/abs/2612.47958}, 
+}
+```
+
 
 ## Authors
 
