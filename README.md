@@ -36,9 +36,9 @@ The calculated results are saved in the `output/` directory of each benchmark ca
 
 ## Reference  
 ```bibtex
-@misc{bai2026lineareigenmodeframeworkparallel,
+@misc{bai2026bosk,
       title={A Linear Eigenmode Framework for Parallel and Perpendicular Wave Dispersion in Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions}, 
-      author={Wei Bai and Huasheng Xie},
+      author={Bai, Wei and Xie, Huasheng},
       year={2026},
       eprint={2612.47958},
       archivePrefix={arXiv},
