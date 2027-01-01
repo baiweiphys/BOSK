@@ -52,11 +52,12 @@ The calculated results are saved in the `output/` directory of each benchmark ca
 
 **Wei Bai**
 
-Email: [baiwei12@mail.ustc.edu.cn](mailto\:baiwei12@mail.ustc.edu.cn); [baiweiphys@gmail.com](mailto\:baiweiphys@gmail.com)
+College of Electrical and Power Engineering, Taiyuan University of Technology
 
 **Huasheng Xie**
 
-Email: [huashengxie@gmail.com](mailto\:huashengxie@gmail.com)
+Beijing VeloAlpha Technology Co. Ltd.
+
 
 ## License
 
