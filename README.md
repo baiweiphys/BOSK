@@ -50,13 +50,9 @@ The calculated results are saved in the `output/` directory of each benchmark ca
 
 ## Authors
 
-**Wei Bai**
+**Wei Bai** &mdash; College of Electrical and Power Engineering, Taiyuan University of Technology
 
-College of Electrical and Power Engineering, Taiyuan University of Technology
-
-**Huasheng Xie**
-
-Beijing VeloAlpha Technology Co. Ltd.
+**Huasheng Xie** &mdash; Beijing VeloAlpha Technology Co. Ltd.
 
 
 ## License
